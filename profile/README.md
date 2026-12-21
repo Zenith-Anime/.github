@@ -4,8 +4,8 @@ Cross-platform media player built with Kotlin Multiplatform, Compose Multiplatfo
 
 ## Repositories
 
-- **[app](https://github.com/Zenith-Anime/app)** : Zenith client for Android, Android TV, Linux, Windows, and macOS.
-- **[sdk](https://github.com/Zenith-Anime/sdk)** : TypeScript Provider SDK (`@zenith-anime/sdk`), CLI tooling, starter template, and documentation for `.zpk` plugins.
+- **[app](https://github.com/Zenith-Anime/app)**: Zenith client for Android, Android TV, Linux, Windows, and macOS.
+- **[sdk](https://github.com/Zenith-Anime/sdk)**: TypeScript Provider SDK (`@zenith-anime/sdk`), CLI tooling, starter template, and documentation for `.zpk` plugins.
 
 ## Links
 
