@@ -1,35 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" fill="none">
   <defs>
-    <linearGradient id="zenithGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#72FF30" />
-      <stop offset="100%" stop-color="#34D399" />
+    <linearGradient id="zenithGradLight" x1="201.39" y1="127.91" x2="423.25" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#149E2F" />
+      <stop offset="100%" stop-color="#059669" />
     </linearGradient>
-    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="accentRuleLight" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#149E2F" />
       <stop offset="55%" stop-color="#059669" />
-      <stop offset="100%" stop-color="#DCDCD6" stop-opacity="0" />
+      <stop offset="100%" stop-color="#D4D4CD" stop-opacity="0" />
     </linearGradient>
   </defs>
 
-  <rect x="0.5" y="0.5" width="1199" height="259" rx="16" fill="#F6F6F3" stroke="#DCDCD6" />
-  <rect x="48" y="258" width="420" height="2" fill="url(#accentRule)" />
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="22" fill="#F6F6F3" stroke="#D4D4CD" />
+  <rect x="48" y="258" width="420" height="2" fill="url(#accentRuleLight)" />
 
-  <!-- Official Zenith logo tile -->
-  <rect x="56" y="64" width="132" height="132" rx="28" fill="url(#zenithGrad)" />
-  <g transform="translate(82.4, 90.4) scale(3.3)">
-    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" fill="#000000" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Official Zenith modular Play logo tile (Light) -->
+  <rect x="56" y="64" width="132" height="132" rx="28" fill="#FFFFFF" stroke="#D4D4CD" />
+  <g transform="translate(70, 78) scale(0.203125)">
+    <path d="M 127.15 85.04 L 179.20 115.10 L 179.20 311.18 L 127.15 341.23 Z" fill="#111111" />
+    <path d="M 201.39 127.91 L 423.25 256.00 L 371.20 286.05 L 201.39 188.01 Z" fill="url(#zenithGradLight)" />
+    <path d="M 127.15 426.96 L 349.01 298.86 L 296.96 268.81 L 127.15 366.85 Z" fill="#111111" />
   </g>
 
   <!-- Wordmark & descriptor -->
-  <text x="224" y="122" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="#111111" letter-spacing="-1.5">Zenith</text>
-  <text x="226" y="162" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="500" fill="#4A4A4A">Cross-platform media player powered by libmpv &amp; Compose Multiplatform</text>
+  <text x="224" y="122" font-family="'Unbounded', 'Golos Text', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="60" font-weight="800" fill="#111111" letter-spacing="-1.5">Zenith</text>
+  <text x="226" y="162" font-family="'Golos Text', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="500" fill="#52524E">Cross-platform media player powered by libmpv &amp; Compose Multiplatform</text>
 
   <!-- Compact metadata line -->
-  <text x="226" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" fill="#0C8233">v0.1.0</text>
-  <text x="288" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#6E6E6E">·  Android  ·  Android TV  ·  Linux  ·  Windows  ·  macOS  ·  MIT</text>
+  <text x="226" y="198" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" fill="#0C8233">v0.1.0</text>
+  <text x="288" y="198" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#52524E">·  Android  ·  Android TV  ·  Linux  ·  Windows  ·  macOS  ·  MIT</text>
 
   <!-- Right structural index -->
-  <text x="1144" y="68" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#6E6E6E">ZENITH-ANIME ORG</text>
-  <rect x="1032" y="180" width="112" height="32" rx="8" fill="#FFFFFF" stroke="#DCDCD6" />
-  <text x="1088" y="201" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#4A4A4A">.zpk · QuickJS</text>
+  <text x="1144" y="68" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#52524E">ZENITH-ANIME ORG</text>
+  <rect x="1032" y="180" width="112" height="32" rx="16" fill="#FFFFFF" stroke="#D4D4CD" />
+  <text x="1088" y="201" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#52524E">.zpk · QuickJS</text>
 </svg>
